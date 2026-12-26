@@ -1,4 +1,4 @@
-# 05 Graphs
+# 06 Hashing
 
-1. **Graph Representation Using an Adjacency Matrix** — `1_adjacency_matrix.c` and `1_adjacency_matrix.md`
-2. **Breadth-First Search and Depth-First Search** — `2_bfs_dfs.c` and `2_bfs_dfs.md`
+1. **Hashing Using Linear Probing** — `1_linear_probing.c` and `1_linear_probing.md`
+2. **Hashing Using Quadratic Probing** — `2_quadratic_probing.c` and `2_quadratic_probing.md`
