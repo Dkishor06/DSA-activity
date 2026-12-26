@@ -1,4 +1,4 @@
-# 06 Hashing
+# 07 Leftist Trees
 
-1. **Hashing Using Linear Probing** — `1_linear_probing.c` and `1_linear_probing.md`
-2. **Hashing Using Quadratic Probing** — `2_quadratic_probing.c` and `2_quadratic_probing.md`
+1. **Leftist Heap Insertion and Delete-Min** — `1_leftist_heap_operations.c` and `1_leftist_heap_operations.md`
+2. **Merge Two Leftist Heaps** — `2_merge_leftist_heaps.c` and `2_merge_leftist_heaps.md`
