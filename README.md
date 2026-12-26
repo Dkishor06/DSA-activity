@@ -1,4 +1,4 @@
-# 03 Threaded Binary Trees
+# 04 Binary Search Tree
 
-1. **Create and Traverse an Inorder Threaded Binary Search Tree** — `1_inorder_threaded_tree.c` and `1_inorder_threaded_tree.md`
-2. **Search for a Key in an Inorder Threaded Binary Search Tree** — `2_threaded_bst_search.c` and `2_threaded_bst_search.md`
+1. **Insertion and Searching in a Binary Search Tree** — `1_bst_insert_search.c` and `1_bst_insert_search.md`
+2. **Deletion in a Binary Search Tree** — `2_bst_deletion.c` and `2_bst_deletion.md`
